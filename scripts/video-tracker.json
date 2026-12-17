@@ -1,7 +1,6 @@
 {
   "seenVideoIds": {
     "UC0a_pO439rhcyHBZq3AKdrw": [
-      "SCU5RRbekO0",
       "SDAckSTaM0w",
       "lrUecPteNHY",
       "u3TlbeVreEQ",
@@ -47,7 +46,8 @@
       "VN_m0D1y42w",
       "9WQz32PwrOU",
       "U2Zw4EkcsbA",
-      "CClz7ex8XUk"
+      "CClz7ex8XUk",
+      "dHkN1QmLyNc"
     ],
     "UCs8o1mdWAfefJkdBg632_tg": [
       "Ag7S-s5hJXw",
@@ -247,12 +247,12 @@
     ]
   },
   "lastChecked": {
-    "UC0a_pO439rhcyHBZq3AKdrw": "2026-12-16T13:08:02.225Z",
-    "UCs8o1mdWAfefJkdBg632_tg": "2026-12-16T13:08:18.759Z",
-    "UCbmNph6atAoGfqLoCL_duAg": "2026-12-16T13:08:26.996Z",
-    "UCAuUUnT6oDeKwE6v1NGQxug": "2026-12-16T13:08:34.822Z",
-    "UC415bOPUcGSamy543abLmRA": "2026-12-16T13:07:56.549Z",
-    "UCLXo7UDZvByw2ixzpQCufnA": "2026-12-16T13:08:42.704Z",
-    "UCqeXB2WsPdzcdCdP-bUc52g": "2026-12-16T13:08:10.638Z"
+    "UC0a_pO439rhcyHBZq3AKdrw": "2026-12-17T13:08:08.893Z",
+    "UCs8o1mdWAfefJkdBg632_tg": "2026-12-17T13:09:17.374Z",
+    "UCbmNph6atAoGfqLoCL_duAg": "2026-12-17T13:09:41.398Z",
+    "UCAuUUnT6oDeKwE6v1NGQxug": "2026-12-17T13:10:10.774Z",
+    "UC415bOPUcGSamy543abLmRA": "2026-12-17T13:07:38.526Z",
+    "UCLXo7UDZvByw2ixzpQCufnA": "2026-12-17T13:10:39.542Z",
+    "UCqeXB2WsPdzcdCdP-bUc52g": "2026-12-17T13:08:47.978Z"
   }
 }
